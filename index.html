@@ -1,39 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
+  <!-- head element stores metadata-->
+  <!--use netlify when ready to deploy :3-->
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>My Blog Site</title>
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
     <style>
-      body {
-        margin: 0;
-        padding: 0;
-        font-family: Arial, sans-serif;
-      }
-      .header {
-        background-color: steelblue;
-        color: white;
-        padding: 40px;
-        text-align: center;
-      }
-      .content {
-        padding: 30px;
-      }
+    body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Ubuntu Mono', monospace;
+    }
+    .header {
+    background-color: lightblue;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    }
+    .content {
+    padding: 30px;
+    }
+    ul.breadcrumb {
+    padding: 8px;
+    list-style: none;
+    background-color: #eee;
+    }
+
+    ul.breadcrumb li {display: inline;}
+    ul.breadcrumb li a {color:green;}
+
+    ul.breadcrumb li+li:before {
+    padding: 8px;
+    color: black;
+    content:"/\00a0";
+    }
     </style>
   </head>
-  <body>
 
+  <body>
     <div class="header">
-      <h1>Welcome to My Blog</h1>
-      <p>Hello Grace! Your site is working!</p>
+      <h1>GG_Blog</h1>
     </div>
+
+    <ul class="breadcrumb">
+      <li><a href="#Home">Home</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#Extras">Extras</a></li>
+    </ul>
 
     <div class="content">
       <h2>First Post</h2>
-      <p>This is my first blog post. Browser Sync is live reloading this page!</p>
+      <p>This is my first blog post</p>
     </div>
 
   </body>
